@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+  }
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100;
+  }
+  .dashboard-canvas {
+    min-height: 100vh;
+    background-color: #f8fafc;
+    background-image:
+      radial-gradient(ellipse at 8% 0%, rgb(196 181 253 / 42%), transparent 32%),
+      radial-gradient(ellipse at 92% 8%, rgb(103 232 249 / 28%), transparent 30%),
+      radial-gradient(ellipse at 72% 96%, rgb(253 224 71 / 16%), transparent 32%);
+  }
+  .auth-canvas {
+    background-color: #f8fafc;
+    background-image:
+      radial-gradient(ellipse at 12% 8%, rgb(196 181 253 / 45%), transparent 32%),
+      radial-gradient(ellipse at 88% 84%, rgb(103 232 249 / 30%), transparent 34%);
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .dashboard-canvas {
+    background-color: #020617;
+    background-image:
+      radial-gradient(ellipse at 8% 0%, rgb(91 33 182 / 25%), transparent 34%),
+      radial-gradient(ellipse at 92% 8%, rgb(8 145 178 / 18%), transparent 30%),
+      radial-gradient(ellipse at 72% 96%, rgb(180 83 9 / 12%), transparent 32%);
+  }
+  .auth-canvas {
+    background-color: #020617;
+    background-image:
+      radial-gradient(ellipse at 12% 8%, rgb(91 33 182 / 26%), transparent 34%),
+      radial-gradient(ellipse at 88% 84%, rgb(8 145 178 / 18%), transparent 34%);
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900;
+  }
+  .field-label {
+    @apply mb-1 block text-sm font-medium text-slate-700 dark:text-slate-300;
+  }
+  .field-input {
+    @apply block w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm shadow-sm
+      placeholder:text-slate-400 focus:border-violet-500 focus:outline-none focus:ring-2
+      focus:ring-violet-500/30 disabled:opacity-60 dark:border-slate-700 dark:bg-slate-950;
+  }
+  .field-error {
+    @apply mt-1 text-xs text-red-600 dark:text-red-400;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-medium
+      transition focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-600/50
+      disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-primary {
+    @apply btn bg-gradient-to-r from-violet-600 via-indigo-600 to-cyan-600 text-white shadow-md shadow-indigo-500/20 hover:from-violet-700 hover:via-indigo-700 hover:to-cyan-700;
+  }
+  .btn-secondary {
+    @apply btn border border-slate-300 bg-white text-slate-700 hover:bg-slate-100
+      dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800;
+  }
+}

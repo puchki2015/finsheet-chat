@@ -1,0 +1,28 @@
+<svg width="240" height="190" viewBox="0 0 240 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="card" x1="43" y1="36" x2="193" y2="154" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5F3FF"/>
+      <stop offset="1" stop-color="#ECFEFF"/>
+    </linearGradient>
+    <linearGradient id="bubble" x1="119" y1="22" x2="199" y2="80" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+  <circle cx="120" cy="96" r="82" fill="#EDE9FE" fill-opacity=".65"/>
+  <circle cx="43" cy="63" r="8" fill="#22D3EE"/>
+  <circle cx="193" cy="125" r="6" fill="#F472B6"/>
+  <rect x="43" y="51" width="130" height="95" rx="20" fill="url(#card)" stroke="white" stroke-width="4"/>
+  <rect x="61" y="69" width="44" height="8" rx="4" fill="#C4B5FD"/>
+  <rect x="61" y="87" width="91" height="5" rx="2.5" fill="#CBD5E1"/>
+  <rect x="61" y="101" width="73" height="5" rx="2.5" fill="#E2E8F0"/>
+  <rect x="61" y="119" width="27" height="13" rx="6.5" fill="#A7F3D0"/>
+  <rect x="94" y="119" width="27" height="13" rx="6.5" fill="#FDE68A"/>
+  <rect x="127" y="119" width="27" height="13" rx="6.5" fill="#FBCFE8"/>
+  <path d="M132 27c0-7 6-13 13-13h39c7 0 13 6 13 13v20c0 7-6 13-13 13h-17l-13 11v-11h-9c-7 0-13-6-13-13V27Z" fill="url(#bubble)"/>
+  <circle cx="158" cy="37" r="3" fill="white"/>
+  <circle cx="169" cy="37" r="3" fill="white"/>
+  <circle cx="180" cy="37" r="3" fill="white"/>
+  <path d="m187 94 5 6 12-14" stroke="#7C3AED" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m43 151 4 8 8 4-8 4-4 8-4-8-8-4 8-4 4-8Z" fill="#F472B6"/>
+</svg>
